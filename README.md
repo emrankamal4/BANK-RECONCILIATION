@@ -1,4 +1,5 @@
-<img width="1334" height="662" alt="image" src="https://github.com/user-attachments/assets/646c289e-d4c9-4e9e-9df0-4a86acd80169" /># Bank Reconciliation Project – Excel
+![Uploading Reconciliation_02.png…]()
+<img width="1250" height="655" alt="Reconciliation_02" src="https://github.com/user-attachments/assets/ab114eaa-48c0-46a4-bc2d-8baa13b2bbd8" />
 
 This project is based on a fictional organization called **Northstar Community Services**. The task was to reconcile its bank statement with the cash book for March 2026, find the reasons for the differences, and prepare the required journal entries.
 
